@@ -22,7 +22,7 @@ other_ingredients:
     - 1 Campden Tablet (water additive)
 brew_date: "8/8/2026"
 target_og: "1.058"
-actual_og: "TBD"
+actual_og: "1.068"
 target_fg: "1.014"
 actual_fg: "TBD"
 target_abv: "5.8%"
