@@ -2,7 +2,7 @@
 layout: beer
 beer_key: monks-elixir
 title: "Monk's Elixir"
-status: in_design
+status: in_production
 style: Belgian Dubbel
 group: Belgian
 logo: /assets/images/beer/monks_elixir.png
@@ -25,7 +25,7 @@ other_ingredients:
     - 1 Campden Tablet (water additive)
 brew_date: "8/8/2026"
 target_og: "1.065"
-actual_og: "TBA"
+actual_og: "1.066"
 target_fg: "1.005"
 actual_fg: "TBA"
 target_abv: "7.9%"
@@ -76,7 +76,7 @@ rating: ""
 brewers_notes:
     - title: "Better the second time around?"
       description:
-          "TBD"
+          "The brew went well. Let's see how it tastes."
     - title: "Remix of a classic"
       description:
           "Another version of Monk Juice but with Elixir hops instead of the traditional Hallertauer Mittelfrüh"

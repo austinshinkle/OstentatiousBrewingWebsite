@@ -1,5 +1,5 @@
 ---
-layout: brewery-in-production
+layout: brewery-in-development
 status: in_production
 title: In Production
 description: This is what is currently being produced!

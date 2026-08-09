@@ -1,8 +1,8 @@
 ---
 layout: beer
-beer_key: zeltzeit
+beer_key: zeltzeit-v2
 title: "Zeltzeit (Version 2)"
-status: in_design
+status: in_production
 style: German Festbier
 group: Lager
 logo: /assets/images/beer/zeltzeit_v2.png
