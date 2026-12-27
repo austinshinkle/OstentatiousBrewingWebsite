@@ -2,7 +2,7 @@
 layout: beer
 beer_key: monks-triumph
 title: "Monk's Triumph"
-status: on_tap
+status: past_beer
 style: Belgian Dubbel
 group: Belgian
 logo: /assets/images/beer/monks_triumph.png

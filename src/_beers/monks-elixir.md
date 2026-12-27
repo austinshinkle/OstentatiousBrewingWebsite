@@ -2,7 +2,7 @@
 layout: beer
 beer_key: monks-elixir
 title: "Monk's Elixir"
-status: in_production
+status: on_tap
 style: Belgian Dubbel
 group: Belgian
 logo: /assets/images/beer/monks_elixir.png
